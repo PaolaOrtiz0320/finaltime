@@ -1,0 +1,229 @@
+/* === RESET === */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #05060b, #0c1425);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* === HUD SUPERIOR === */
+#hud {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  max-width: 1100px;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(5, 10, 25, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  z-index: 100;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.4);
+}
+
+#hud-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+#hud-left span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  color: #ffffff;
+  font-weight: 800;
+  text-shadow: 0 0 4px rgba(0, 140, 255, 0.7);
+}
+
+/* === BOTONES SUPERIORES === */
+#hud-right {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+#hud-right button {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #1d4eff, #00a2ff);
+  border: none;
+  color: #fff;
+  font-weight: 800;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 12px rgba(0, 140, 255, 0.6);
+  transition: all 0.25s ease;
+}
+
+#hud-right button:hover {
+  background: linear-gradient(135deg, #66b7ff, #1d6fff);
+  box-shadow: 0 0 18px rgba(100, 190, 255, 0.9);
+  transform: translateY(-2px);
+}
+
+/* === MENÚ DE PAUSA === */
+#pauseMenu {
+  position: fixed;
+  inset: 0;
+  display: none;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  z-index: 200;
+}
+
+.pause-box {
+  background: linear-gradient(180deg, rgba(20, 25, 45, 0.95), rgba(10, 12, 25, 0.95));
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  padding: 45px 60px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(50, 140, 255, 0.4);
+  max-width: 360px;
+  width: 85%;
+  animation: fadeIn 0.4s ease;
+}
+
+.pause-box h2 {
+  margin-top: 0;
+  font-size: 26px;
+  color: #66b7ff;
+  font-weight: 900;
+  text-shadow: 0 0 8px rgba(100, 180, 255, 0.8);
+}
+
+.pause-box button {
+  display: block;
+  margin: 14px auto;
+  padding: 10px 22px;
+  background: linear-gradient(135deg, #1d4eff, #00a2ff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 800;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.6);
+}
+
+.pause-box button:hover {
+  background: linear-gradient(135deg, #5fbaff, #1d6fff);
+  transform: scale(1.05);
+}
+
+/* === GAME OVER === */
+#game-over {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(15, 20, 40, 0.95);
+  padding: 28px 55px;
+  border-radius: 16px;
+  text-align: center;
+  z-index: 300;
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 800;
+  box-shadow: 0 0 25px rgba(80, 150, 255, 0.5);
+  animation: fadeIn 0.4s ease;
+}
+
+#game-over h2 {
+  color: #66b7ff;
+  font-size: 24px;
+  text-shadow: 0 0 8px rgba(90, 170, 255, 0.8);
+}
+
+#game-over button {
+  background: linear-gradient(135deg, #1d4eff, #00a2ff);
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 900;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.5);
+}
+
+#game-over button:hover {
+  background: linear-gradient(135deg, #66b7ff, #1d6fff);
+  transform: scale(1.1);
+}
+
+#game-over h2 {
+  color: #66b7ff;
+}
+ 
+/* === FOOTER CENTRADO === */
+footer {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15px;
+  z-index: 50;
+  color: #ffffff;
+  font-weight: 900;
+  background: rgba(5, 10, 25, 0.95);
+  padding: 10px 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 140, 255, 0.5);
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.4);
+  text-shadow: 0 0 6px rgba(0, 140, 255, 0.6);
+  animation: footerPulse 3s ease-in-out infinite alternate;
+}
+
+footer::after {
+  content: " © Todos los derechos reservados";
+  color: #99ccff;
+  font-weight: 700;
+}
+
+/* === ANIMACIONES === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes footerPulse {
+  from { box-shadow: 0 0 10px rgba(0, 140, 255, 0.4); }
+  to { box-shadow: 0 0 20px rgba(100, 190, 255, 0.8); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  #hud {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  #hud-right button {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  footer {
+    font-size: 13px;
+    padding: 6px 16px;
+  }
+}

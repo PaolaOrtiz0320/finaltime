@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Time - Contratiempo</title>
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+  <!-- CONTENEDOR DEL JUEGO -->
+  <div id="container"></div>
+
+  <!-- HUD SUPERIOR -->
+  <div id="hud">
+    <div id="hud-left">
+      <span>❤️ Vidas: <b id="lives">5</b></span>
+      <span>⭐ Puntaje: <b id="score">0</b></span>
+      <span>⏱ Tiempo: <b id="timer">60</b>s</span>
+      <span>🧭 Nivel: <b id="level">1</b></span>
+    </div>
+    <div id="hud-right">
+      <button id="pauseBtn">⏸️ Pausar</button>
+      <button id="exitBtn">🚪 Salir</button>
+    </div>
+  </div>
+
+  <!-- MENSAJE DE FIN -->
+  <div id="game-over" style="display:none;">
+    <h2 id="game-over-text">¡Se acabó el tiempo!</h2>
+    <p>Puntaje final: <span id="final-score">0</span></p>
+    <button id="restartBtn">Reiniciar</button>
+  </div>
+
+  <!-- MENÚ DE PAUSA -->
+  <div id="pauseMenu" style="display:none;">
+    <div class="pause-box">
+      <h2>Juego en pausa</h2>
+      <button id="resumeBtn">Continuar</button>
+      <button id="restartBtn">Reiniciar</button>
+      <button id="exitGameBtn">Salir</button>
+    </div>
+  </div>
+
+  <!-- CRÉDITOS -->
+  <footer>Desarrollado por <b>Paola Ortiz</b></footer>
+
+  <!-- IMPORTMAP -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./build/three.module.js",
+        "three/addons/": "./jsm/"
+      }
+    }
+  </script>
+
+  <!-- SCRIPT PRINCIPAL -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
